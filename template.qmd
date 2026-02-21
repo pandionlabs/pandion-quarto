@@ -1,5 +1,6 @@
 ---
-title: Pandion Labs
+title: Pandion
+subtitle: Labs
 date: 2026-02-21
 format:
   pandion-quarto-typst: default

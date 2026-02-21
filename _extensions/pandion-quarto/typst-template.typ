@@ -3,6 +3,7 @@
 // Go ahead and customize it to your liking!
 #let pan-project(
   title: "",
+  subtitle: "",
   authors: (
     (name: "Anna Dodd", email: "anna@pandionlabs.dev"),
     (name: "Kelly Kapsar", email: "kelly@pandionlabs.dev"),
@@ -54,6 +55,8 @@
   text(1.1em, doc_number)
   v(1.2em, weak: true)
   text(font: sans-font, 2em, weight: 700, title)
+  v(1em, weak: true)
+  text(font: sans-font, 1.2em, weight: 400, subtitle)
 
   // Author information.
   pad(
